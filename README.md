@@ -11,8 +11,8 @@ Mini project for Mobile shop
 - Agile Board
 - Markdown
 ## Branches Strantegy
-feature/login
-feature/products
-feature/customers
-feature/billing
-feature/reports
+- feature/login
+- feature/products
+- feature/customers
+- feature/billing
+- feature/reports
